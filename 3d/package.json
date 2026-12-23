@@ -1,0 +1,19 @@
+{
+  "name": "ntsh-campus-map",
+  "version": "1.0.0",
+  "description": "新北高中 3D 校園導覽",
+  "main": "src/main.js",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "build": "node build.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "module",
+  "dependencies": {
+    "esbuild": "^0.25.10",
+    "lucide": "^0.545.0",
+    "three": "^0.180.0"
+  }
+}

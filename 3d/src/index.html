@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#bce6fb">
+<link rel="icon" href="data:,"><title>新北高中｜3D 校園導覽</title>
+<style>/*CSS*/</style>
+</head>
+<body>
+<div class="sky" aria-hidden="true">
+<div class="cloud cloud1"></div><div class="cloud cloud2"></div><div class="cloud cloud3"></div><div class="cloud cloud4"></div>
+<svg viewBox="0 0 110 60" class="birds" fill="none" stroke="#4684a7" stroke-width="3.7" stroke-linecap="round"><path d="M10 15Q21 14 26 22Q30 12 43 9M61 37Q70 36 74 43Q79 35 89 35M66 9Q73 8 78 14Q81 8 89 7"/></svg>
+</div>
+<main id="stage" aria-label="新北高中立體校園地圖">
+<canvas id="view" tabindex="0" aria-label="拖曳旋轉、滾輪縮放，右鍵拖曳平移。也可使用方向鍵及加減鍵。"></canvas>
+<div id="markers"></div>
+</main>
+<aside id="panel" class="paper">
+ <header><span class="crest"></span><div><h1>新北高中</h1><div class="subtitle">3D 校園導覽</div></div>
+ <button id="collapse" data-i="PanelLeftClose" title="收合地點清單"></button></header>
+ <div id="browser">
+ <div class="search"><span data-i="Search"></span><input id="query" type="search" placeholder="搜尋校園地點" autocomplete="off" aria-label="搜尋校園地點"><button data-i="X" title="清除搜尋" id="clear" hidden></button></div>
+ <nav id="categories" aria-label="地點類別"></nav>
+ <div id="locations" aria-label="校園地點清單"></div>
+ <button id="meet"><span class="duo"></span><div><strong>遇見校園夥伴</strong><small>點選同學或車輛聊聊天</small></div><i>✦</i></button>
+ </div>
+</aside>
+<button id="open" class="paper" title="開啟地點清單"><span class="crest"></span><span>新北高中</span><span data-i="List"></span></button>
+<div class="toptools tools">
+<button id="tags" class="paper" aria-pressed="true" title="顯示或隱藏地點標示"><span data-i="MapPin"></span><span>地點標示</span><i></i></button>
+<div class="group paper"><button data-i="Pause" title="暫停動畫" id="pause"></button><button data-i="Maximize" id="full" title="全螢幕"></button></div>
+</div>
+<div class="righttools tools">
+<button class="compass paper" id="compass" title="恢復原圖方向" aria-label="恢復原圖方向"><svg viewBox="0 0 54 54"><circle cx="27" cy="27" r="24.3" fill="none" stroke="#c2d7e3" stroke-dasharray="1.3 5.06" stroke-width="2.6"/><path fill="#f06050" d="M27 7L34 27L27 24L20 27Z"/><path fill="#294458" d="M27 47L34 27L27 30L20 27Z"/><circle cx="27" cy="27" r="3" fill="#63798a"/></svg></button>
+<div class="group paper"><button id="plan" title="切換俯視圖">2D</button><button data-i="House" id="home" title="回到校園全景"></button></div>
+<div class="group paper"><button data-i="Plus" id="plus" title="放大"></button><button data-i="Minus" id="minus" title="縮小"></button></div>
+<button class="paper" data-i="CircleHelp" title="操作說明" id="help"></button>
+</div>
+<div class="tips paper" id="tips"><span data-i="Rotate3d"></span>拖曳旋轉<b></b><span data-i="Mouse"></span>滾輪縮放<b></b><span data-i="Move"></span>右鍵平移</div>
+<section class="paper" id="details" hidden aria-live="polite"></section>
+<div id="mobileNav" class="paper">
+ <button id="quickPlaces"><span data-i="Search"></span>找地點</button>
+ <button id="quickFriend"><span></span>和同學聊聊</button>
+ <small>單指旋轉 · 雙指縮放與平移</small>
+</div>
+<dialog class="paper" id="guide"><form method="dialog"><button data-i="X" title="關閉說明"></button></form><h2>探索新北高中</h2>
+<p>從清單搜尋地點，或直接點選地圖上的建築和標示，就能飛到該處。點選學生或車輛，聽聽他們的校園小故事。</p>
+<div class="how"><span data-i="Rotate3d"></span><strong>旋轉與俯仰</strong>單指或滑鼠左鍵拖曳</div>
+<div class="how"><span data-i="ZoomIn"></span><strong>放大與縮小</strong>雙指開合或滾動滑鼠滾輪</div>
+<div class="how"><span data-i="Move"></span><strong>平移地圖</strong>雙指或滑鼠右鍵拖曳</div>
+<div class="how"><span data-i="House"></span><strong>校園全景</strong>按小屋或鍵盤 Home 鍵</div>
+<p>鍵盤可用方向鍵旋轉，搭配 Shift 平移，用 ＋／－ 縮放。點羅盤可回到原圖方向。</p>
+<small>依提供的導覽圖繪製。建築高度、立面與角色對話均為示意。</small></dialog>
+<div id="load"><span class="crest"></span><strong>新北高中</strong><span>正在準備 3D 校園…</span></div>
+<script>/*SCRIPT*/</script>
+</body></html>
